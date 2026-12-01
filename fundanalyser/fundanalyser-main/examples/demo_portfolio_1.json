@@ -1,0 +1,30 @@
+{
+  "label": "DEMO DATA: Portfolio 1 - Young Aggressive Investor",
+  "description": "28-year-old aggressive growth investor with long horizon and high equity allocation across flexi cap and small cap funds.",
+  "investor_profile": {
+    "investor_id": "demo_inv_1",
+    "age": 28,
+    "risk_profile": "AGGRESSIVE",
+    "investment_goal": "WEALTH_CREATION",
+    "investment_horizon_years": 15,
+    "monthly_income": 150000.0,
+    "liquidity_needs": "LOW"
+  },
+  "holdings": [
+    {
+      "scheme_name": "Parag Parikh Flexi Cap Fund - Direct Plan - Growth",
+      "scheme_id": "122639",
+      "invested_amount": 250000.0
+    },
+    {
+      "scheme_name": "Axis Small Cap Fund - Direct Plan - Growth",
+      "scheme_id": "120503",
+      "invested_amount": 150000.0
+    },
+    {
+      "scheme_name": "Nippon India Small Cap Fund - Direct Plan - Growth",
+      "scheme_id": "120594",
+      "invested_amount": 100000.0
+    }
+  ]
+}

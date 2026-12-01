@@ -1,0 +1,28 @@
+{
+  "label": "DEMO DATA: Portfolio 3 - Investor with High Overlapping Funds",
+  "description": "Portfolio holding multiple large-cap equity schemes with identical top stock holdings (HDFC Bank, ICICI Bank, Reliance).",
+  "investor_profile": {
+    "investor_id": "demo_inv_3",
+    "age": 35,
+    "risk_profile": "AGGRESSIVE",
+    "investment_goal": "WEALTH_CREATION",
+    "investment_horizon_years": 10
+  },
+  "holdings": [
+    {
+      "scheme_name": "HDFC Top 100 Fund - Direct Plan - Growth",
+      "scheme_id": "119063",
+      "invested_amount": 200000.0
+    },
+    {
+      "scheme_name": "SBI Bluechip Fund - Direct Plan - Growth",
+      "scheme_id": "125497",
+      "invested_amount": 200000.0
+    },
+    {
+      "scheme_name": "Parag Parikh Flexi Cap Fund - Direct Plan - Growth",
+      "scheme_id": "122639",
+      "invested_amount": 200000.0
+    }
+  ]
+}

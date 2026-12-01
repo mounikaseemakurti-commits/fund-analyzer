@@ -1,0 +1,47 @@
+graph TD
+    User([Investor / User]) -->|Inputs Profile & Portfolio| ReactUI[React Frontend / Vite]
+    ReactUI -->|POST /api/v1/portfolio/analyze| API[FastAPI Gateway]
+    
+    subgraph Core System Pipeline
+        API --> InputVal[Input Validation Engine]
+        InputVal -->|Validated Input| DataRetrieval[Portfolio Data Layer]
+        
+        subgraph Data & Normalization
+            DataRetrieval -->|Scheme Code| MFAPI[MFAPI Provider - Live NAV]
+            DataRetrieval -->|Holdings Lookup| EnrichedDB[Enriched Holdings Provider]
+            DataRetrieval -->|Fallback| MockDB[Mock Data Provider]
+            MFAPI --> NormEngine[Data Normalization Engine]
+            EnrichedDB --> NormEngine
+            MockDB --> NormEngine
+        end
+        
+        NormEngine -->|Normalized Models| AnalyticsEngine[Deterministic Financial Analytics]
+        
+        subgraph Deterministic Analytics Engine
+            AnalyticsEngine --> Allocation[Portfolio Allocation Engine]
+            AnalyticsEngine --> Concentration[Concentration & HHI Engine]
+            AnalyticsEngine --> Overlap[Stock Overlap Matrix Engine]
+            AnalyticsEngine --> Performance[Risk & Return Engine]
+            AnalyticsEngine --> Suitability[Investor Suitability Engine]
+            AnalyticsEngine --> Anomalies[Portfolio Anomaly Detector]
+        end
+        
+        Allocation --> EvidenceLayer[Evidence & Provenance System]
+        Concentration --> EvidenceLayer
+        Overlap --> EvidenceLayer
+        Performance --> EvidenceLayer
+        Suitability --> EvidenceLayer
+        Anomalies --> EvidenceLayer
+        
+        EvidenceLayer -->|Verified Findings + Evidence| LLMEngine[LLM Intelligence Layer]
+        
+        subgraph LLM Intelligence & Validation
+            LLMEngine -->|Prompt + Constraints| ProviderAbstraction[OpenAI / Gemini / Mock LLM]
+            ProviderAbstraction -->|Structured Output| InsightVal[Insight Schema & Claim Validator]
+            InsightVal -->|Validated Insights| Prioritization[Insight Prioritization Engine]
+        end
+        
+        Prioritization -->|Structured JSON Response| API
+    end
+    
+    API -->|PortfolioAnalysisResponse| ReactUI

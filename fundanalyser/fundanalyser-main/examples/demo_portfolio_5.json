@@ -1,0 +1,33 @@
+{
+  "label": "DEMO DATA: Portfolio 5 - Well-Diversified Multi-Asset Investor",
+  "description": "50-year-old investor with balanced asset allocation across Large Cap, Small Cap, Hybrid, and Liquid debt funds.",
+  "investor_profile": {
+    "investor_id": "demo_inv_5",
+    "age": 50,
+    "risk_profile": "MODERATE",
+    "investment_goal": "RETIREMENT",
+    "investment_horizon_years": 10
+  },
+  "holdings": [
+    {
+      "scheme_name": "HDFC Top 100 Fund - Direct Plan - Growth",
+      "scheme_id": "119063",
+      "invested_amount": 300000.0
+    },
+    {
+      "scheme_name": "ICICI Prudential Equity & Debt Fund - Direct Plan - Growth",
+      "scheme_id": "119803",
+      "invested_amount": 300000.0
+    },
+    {
+      "scheme_name": "Axis Small Cap Fund - Direct Plan - Growth",
+      "scheme_id": "120503",
+      "invested_amount": 150000.0
+    },
+    {
+      "scheme_name": "SBI Liquid Fund - Direct Plan - Growth",
+      "scheme_id": "119598",
+      "invested_amount": 250000.0
+    }
+  ]
+}

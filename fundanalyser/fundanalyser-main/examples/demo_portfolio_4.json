@@ -1,0 +1,23 @@
+{
+  "label": "DEMO DATA: Portfolio 4 - Highly Concentrated Investor",
+  "description": "Investor with 80% of portfolio concentrated in a single equity mutual fund scheme.",
+  "investor_profile": {
+    "investor_id": "demo_inv_4",
+    "age": 40,
+    "risk_profile": "MODERATE",
+    "investment_goal": "WEALTH_CREATION",
+    "investment_horizon_years": 8
+  },
+  "holdings": [
+    {
+      "scheme_name": "Parag Parikh Flexi Cap Fund - Direct Plan - Growth",
+      "scheme_id": "122639",
+      "invested_amount": 800000.0
+    },
+    {
+      "scheme_name": "SBI Liquid Fund - Direct Plan - Growth",
+      "scheme_id": "119598",
+      "invested_amount": 200000.0
+    }
+  ]
+}

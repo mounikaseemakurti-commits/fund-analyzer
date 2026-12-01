@@ -1,0 +1,227 @@
+[
+  {
+    "id": "TC-01",
+    "name": "Well-diversified portfolio",
+    "investor_profile": {
+      "investor_id": "tc1",
+      "age": 35,
+      "risk_profile": "MODERATE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 10
+    },
+    "holdings": [
+      {"scheme_name": "HDFC Top 100", "scheme_id": "119063", "invested_amount": 250000.0},
+      {"scheme_name": "ICICI Prudential Equity & Debt", "scheme_id": "119803", "invested_amount": 250000.0},
+      {"scheme_name": "Axis Small Cap", "scheme_id": "120503", "invested_amount": 150000.0},
+      {"scheme_name": "SBI Liquid", "scheme_id": "119598", "invested_amount": 350000.0}
+    ],
+    "expected_hhi_status": "WELL_DIVERSIFIED"
+  },
+  {
+    "id": "TC-02",
+    "name": "Highly concentrated portfolio",
+    "investor_profile": {
+      "investor_id": "tc2",
+      "age": 40,
+      "risk_profile": "MODERATE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 8
+    },
+    "holdings": [
+      {"scheme_name": "Parag Parikh Flexi Cap", "scheme_id": "122639", "invested_amount": 900000.0},
+      {"scheme_name": "SBI Liquid", "scheme_id": "119598", "invested_amount": 100000.0}
+    ],
+    "expected_hhi_status": "HIGH_CONCENTRATION"
+  },
+  {
+    "id": "TC-03",
+    "name": "High small-cap exposure",
+    "investor_profile": {
+      "investor_id": "tc3",
+      "age": 30,
+      "risk_profile": "AGGRESSIVE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 12
+    },
+    "holdings": [
+      {"scheme_name": "Axis Small Cap", "scheme_id": "120503", "invested_amount": 300000.0},
+      {"scheme_name": "Nippon India Small Cap", "scheme_id": "120594", "invested_amount": 300000.0}
+    ],
+    "expected_small_cap_pct": 100.0
+  },
+  {
+    "id": "TC-04",
+    "name": "High mid-cap exposure",
+    "investor_profile": {
+      "investor_id": "tc4",
+      "age": 32,
+      "risk_profile": "AGGRESSIVE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 10
+    },
+    "holdings": [
+      {"scheme_name": "Parag Parikh Flexi Cap", "scheme_id": "122639", "invested_amount": 500000.0}
+    ]
+  },
+  {
+    "id": "TC-05",
+    "name": "High stock overlap",
+    "investor_profile": {
+      "investor_id": "tc5",
+      "age": 35,
+      "risk_profile": "AGGRESSIVE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 10
+    },
+    "holdings": [
+      {"scheme_name": "HDFC Top 100", "scheme_id": "119063", "invested_amount": 200000.0},
+      {"scheme_name": "SBI Bluechip", "scheme_id": "125497", "invested_amount": 200000.0}
+    ],
+    "expected_overlap": true
+  },
+  {
+    "id": "TC-06",
+    "name": "Low diversification",
+    "investor_profile": {
+      "investor_id": "tc6",
+      "age": 38,
+      "risk_profile": "MODERATE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 5
+    },
+    "holdings": [
+      {"scheme_name": "HDFC Top 100", "scheme_id": "119063", "invested_amount": 450000.0},
+      {"scheme_name": "SBI Bluechip", "scheme_id": "125497", "invested_amount": 450000.0}
+    ]
+  },
+  {
+    "id": "TC-07",
+    "name": "Moderate-risk investor with aggressive portfolio",
+    "investor_profile": {
+      "investor_id": "tc7",
+      "age": 48,
+      "risk_profile": "MODERATE",
+      "investment_goal": "RETIREMENT",
+      "investment_horizon_years": 5
+    },
+    "holdings": [
+      {"scheme_name": "Nippon India Small Cap", "scheme_id": "120594", "invested_amount": 400000.0},
+      {"scheme_name": "Axis Small Cap", "scheme_id": "120503", "invested_amount": 400000.0}
+    ],
+    "expected_suitability": false
+  },
+  {
+    "id": "TC-08",
+    "name": "High-risk investor with conservative portfolio",
+    "investor_profile": {
+      "investor_id": "tc8",
+      "age": 26,
+      "risk_profile": "AGGRESSIVE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 20
+    },
+    "holdings": [
+      {"scheme_name": "SBI Liquid", "scheme_id": "119598", "invested_amount": 500000.0}
+    ],
+    "expected_suitability": false
+  },
+  {
+    "id": "TC-09",
+    "name": "Missing fund data",
+    "investor_profile": {
+      "investor_id": "tc9",
+      "age": 30,
+      "risk_profile": "MODERATE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 5
+    },
+    "holdings": [
+      {"scheme_name": "Unknown Fund XYZ", "scheme_id": "999999", "invested_amount": 100000.0}
+    ]
+  },
+  {
+    "id": "TC-10",
+    "name": "Missing investor data optional fields",
+    "investor_profile": {
+      "investor_id": "tc10",
+      "age": 30,
+      "risk_profile": "MODERATE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 5
+    },
+    "holdings": [
+      {"scheme_name": "Parag Parikh Flexi Cap", "scheme_id": "122639", "invested_amount": 100000.0}
+    ]
+  },
+  {
+    "id": "TC-11",
+    "name": "Conflicting data scenario",
+    "investor_profile": {
+      "investor_id": "tc11",
+      "age": 35,
+      "risk_profile": "MODERATE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 7
+    },
+    "holdings": [
+      {"scheme_name": "Parag Parikh Flexi Cap", "scheme_id": "122639", "invested_amount": 200000.0}
+    ]
+  },
+  {
+    "id": "TC-12",
+    "name": "API failure scenario",
+    "investor_profile": {
+      "investor_id": "tc12",
+      "age": 30,
+      "risk_profile": "AGGRESSIVE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 10
+    },
+    "holdings": [
+      {"scheme_name": "SBI Bluechip", "scheme_id": "125497", "invested_amount": 100000.0}
+    ]
+  },
+  {
+    "id": "TC-13",
+    "name": "LLM malformed response scenario",
+    "investor_profile": {
+      "investor_id": "tc13",
+      "age": 30,
+      "risk_profile": "AGGRESSIVE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 10
+    },
+    "holdings": [
+      {"scheme_name": "HDFC Top 100", "scheme_id": "119063", "invested_amount": 100000.0}
+    ]
+  },
+  {
+    "id": "TC-14",
+    "name": "Insufficient evidence scenario",
+    "investor_profile": {
+      "investor_id": "tc14",
+      "age": 40,
+      "risk_profile": "MODERATE",
+      "investment_goal": "RETIREMENT",
+      "investment_horizon_years": 10
+    },
+    "holdings": [
+      {"scheme_name": "Newly Launched Fund", "scheme_id": "new_001", "invested_amount": 100000.0}
+    ]
+  },
+  {
+    "id": "TC-15",
+    "name": "Single-fund portfolio",
+    "investor_profile": {
+      "investor_id": "tc15",
+      "age": 29,
+      "risk_profile": "AGGRESSIVE",
+      "investment_goal": "WEALTH_CREATION",
+      "investment_horizon_years": 10
+    },
+    "holdings": [
+      {"scheme_name": "Parag Parikh Flexi Cap", "scheme_id": "122639", "invested_amount": 500000.0}
+    ],
+    "expected_hhi": 10000.0
+  }
+]
